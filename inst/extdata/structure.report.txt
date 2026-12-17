@@ -1,0 +1,7 @@
+parity: NOT EQUAL (base vs compare)
+rows: 2 vs 3; columns: 5 vs 4
+columns only in base: X, Y
+columns only in compare: Z
+type mismatches: B (char vs num)
+rows only in compare: 1
+  row 3

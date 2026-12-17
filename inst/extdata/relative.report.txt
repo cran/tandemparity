@@ -1,0 +1,6 @@
+parity: NOT EQUAL (base vs compare)
+rows: 4 vs 4; columns: 1 vs 1
+value differences: 2 in 1 column
+  V: 2 rows, max abs diff 1e-09
+    row 3: 0 vs 1e-12
+    row 4: 1e-09 vs 2e-09

@@ -1,0 +1,50 @@
+{
+  "parity": 1,
+  "equal": false,
+  "base": {
+    "name": "base",
+    "rows": 2,
+    "columns": 5
+  },
+  "compare": {
+    "name": "compare",
+    "rows": 3,
+    "columns": 4
+  },
+  "options": {
+    "keys": [],
+    "tolerance": 1.5e-08,
+    "method": "mixed",
+    "attrs": [],
+    "max_diffs": 10
+  },
+  "columns": {
+    "only_base": [
+      "X",
+      "Y"
+    ],
+    "only_compare": [
+      "Z"
+    ],
+    "type_mismatch": [
+      {
+        "name": "B",
+        "base": "char",
+        "compare": "num"
+      }
+    ]
+  },
+  "rows": {
+    "n_only_base": 0,
+    "only_base": [],
+    "n_only_compare": 1,
+    "only_compare": [
+      {
+        "row": 3,
+        "keys": null
+      }
+    ]
+  },
+  "attrs": [],
+  "values": []
+}

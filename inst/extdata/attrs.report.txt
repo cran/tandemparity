@@ -1,0 +1,6 @@
+parity: NOT EQUAL (base vs compare)
+rows: 1 vs 1; columns: 2 vs 2
+attribute differences: 3
+  AGE label: "Age" vs "Age in years"
+  SEX label: "Sex" vs null
+  SEX length: "1" vs "2"

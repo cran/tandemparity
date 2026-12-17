@@ -1,0 +1,47 @@
+{
+  "options": {
+    "keys": [
+      "K"
+    ],
+    "names": [
+      "sas é日😀",
+      "r"
+    ]
+  },
+  "base": {
+    "columns": {
+      "K": [
+        "say \"hi\"",
+        "back\\slash",
+        "line1\nline2\r",
+        "tab\tctl\u0001",
+        "é日😀"
+      ],
+      "V": [
+        "a",
+        "back\\slash",
+        "x",
+        "y   ",
+        "é日😀"
+      ]
+    }
+  },
+  "compare": {
+    "columns": {
+      "K": [
+        "back\\slash",
+        "say \"hi\"",
+        "tab\tctl\u0001",
+        "line1\nline2\r",
+        "é日😀 "
+      ],
+      "V": [
+        "back\\slash!",
+        "a",
+        "y",
+        "x\n",
+        "é日😀"
+      ]
+    }
+  }
+}

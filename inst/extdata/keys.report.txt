@@ -1,0 +1,13 @@
+parity: NOT EQUAL (expected vs actual)
+rows: 4 vs 5; columns: 4 vs 4; keys: USUBJID
+rows only in expected: 1
+  USUBJID="03"
+rows only in actual: 2
+  USUBJID="05"
+  USUBJID="06"
+value differences: 3 in 2 columns
+  SEX: 1 row
+    USUBJID="02": "M" vs "F"
+  HEIGHT: 2 rows, max abs diff 0.5
+    USUBJID="01": 165.3 vs 165.8
+    USUBJID="02": null vs 180

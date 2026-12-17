@@ -1,0 +1,70 @@
+{
+  "parity": 1,
+  "equal": false,
+  "base": {
+    "name": "base",
+    "rows": 4,
+    "columns": 3
+  },
+  "compare": {
+    "name": "compare",
+    "rows": 5,
+    "columns": 3
+  },
+  "options": {
+    "keys": [
+      "STUDY",
+      "VISIT"
+    ],
+    "tolerance": 1.5e-08,
+    "method": "mixed",
+    "attrs": [],
+    "max_diffs": 1
+  },
+  "columns": {
+    "only_base": [],
+    "only_compare": [],
+    "type_mismatch": []
+  },
+  "rows": {
+    "n_only_base": 1,
+    "only_base": [
+      {
+        "row": 1,
+        "keys": {
+          "STUDY": "A",
+          "VISIT": 1
+        }
+      }
+    ],
+    "n_only_compare": 2,
+    "only_compare": [
+      {
+        "row": 4,
+        "keys": {
+          "STUDY": "B",
+          "VISIT": 2
+        }
+      }
+    ]
+  },
+  "attrs": [],
+  "values": [
+    {
+      "name": "VAL",
+      "n_diff": 1,
+      "max_abs_diff": null,
+      "diffs": [
+        {
+          "row": 2,
+          "keys": {
+            "STUDY": "A",
+            "VISIT": 2
+          },
+          "base": "y",
+          "compare": "Y"
+        }
+      ]
+    }
+  ]
+}

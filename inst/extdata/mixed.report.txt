@@ -1,0 +1,5 @@
+parity: NOT EQUAL (base vs compare)
+rows: 5 vs 5; columns: 1 vs 1
+value differences: 1 in 1 column
+  V: 1 row, max abs diff 9.999999983634211e-08
+    row 5: 3 vs 3.0000001

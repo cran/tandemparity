@@ -1,0 +1,60 @@
+{
+  "parity": 1,
+  "equal": false,
+  "base": {
+    "name": "sas é日😀",
+    "rows": 5,
+    "columns": 2
+  },
+  "compare": {
+    "name": "r",
+    "rows": 5,
+    "columns": 2
+  },
+  "options": {
+    "keys": [
+      "K"
+    ],
+    "tolerance": 1.5e-08,
+    "method": "mixed",
+    "attrs": [],
+    "max_diffs": 10
+  },
+  "columns": {
+    "only_base": [],
+    "only_compare": [],
+    "type_mismatch": []
+  },
+  "rows": {
+    "n_only_base": 0,
+    "only_base": [],
+    "n_only_compare": 0,
+    "only_compare": []
+  },
+  "attrs": [],
+  "values": [
+    {
+      "name": "V",
+      "n_diff": 2,
+      "max_abs_diff": null,
+      "diffs": [
+        {
+          "row": 2,
+          "keys": {
+            "K": "back\\slash"
+          },
+          "base": "back\\slash",
+          "compare": "back\\slash!"
+        },
+        {
+          "row": 3,
+          "keys": {
+            "K": "line1\nline2\r"
+          },
+          "base": "x",
+          "compare": "x\n"
+        }
+      ]
+    }
+  ]
+}

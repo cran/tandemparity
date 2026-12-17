@@ -1,0 +1,56 @@
+{
+  "options": {
+    "keys": [
+      "STUDY",
+      "VISIT"
+    ],
+    "max_diffs": 1
+  },
+  "base": {
+    "columns": {
+      "STUDY": [
+        "A",
+        "A",
+        "A",
+        "B"
+      ],
+      "VISIT": [
+        1,
+        2,
+        null,
+        1
+      ],
+      "VAL": [
+        "x",
+        "y",
+        "z",
+        "w"
+      ]
+    }
+  },
+  "compare": {
+    "columns": {
+      "STUDY": [
+        "A",
+        "A",
+        "B",
+        "B",
+        "B"
+      ],
+      "VISIT": [
+        null,
+        2,
+        1,
+        2,
+        3
+      ],
+      "VAL": [
+        "z",
+        "Y",
+        "w",
+        "v",
+        "u"
+      ]
+    }
+  }
+}

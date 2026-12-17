@@ -1,0 +1,8 @@
+parity: NOT EQUAL (base vs compare)
+rows: 12 vs 12; columns: 2 vs 2
+value differences: 12 in 1 column
+  N: 12 rows, max abs diff 108
+    row 1: 1 vs 10
+    row 2: 2 vs 20
+    row 3: 3 vs 30
+    ... 9 more

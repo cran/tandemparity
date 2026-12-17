@@ -1,0 +1,6 @@
+parity: NOT EQUAL (sas é日😀 vs r)
+rows: 5 vs 5; columns: 2 vs 2; keys: K
+value differences: 2 in 1 column
+  V: 2 rows
+    K="back\\slash": "back\\slash" vs "back\\slash!"
+    K="line1\nline2\r": "x" vs "x\n"

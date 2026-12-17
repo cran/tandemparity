@@ -1,0 +1,48 @@
+{
+  "options": {
+    "attrs": [
+      "label",
+      "format",
+      "length"
+    ]
+  },
+  "base": {
+    "columns": {
+      "AGE": [
+        64
+      ],
+      "SEX": [
+        "F"
+      ]
+    },
+    "attrs": {
+      "AGE": {
+        "label": "Age",
+        "format": "8."
+      },
+      "SEX": {
+        "label": "Sex",
+        "length": 1
+      }
+    }
+  },
+  "compare": {
+    "columns": {
+      "AGE": [
+        64
+      ],
+      "SEX": [
+        "F"
+      ]
+    },
+    "attrs": {
+      "AGE": {
+        "label": "Age in years",
+        "format": "8."
+      },
+      "SEX": {
+        "length": 2
+      }
+    }
+  }
+}

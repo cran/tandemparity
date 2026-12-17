@@ -1,0 +1,10 @@
+parity: NOT EQUAL (base vs compare)
+rows: 4 vs 5; columns: 3 vs 3; keys: STUDY, VISIT
+rows only in base: 1
+  STUDY="A", VISIT=1
+rows only in compare: 2
+  STUDY="B", VISIT=2
+  ... 1 more
+value differences: 1 in 1 column
+  VAL: 1 row
+    STUDY="A", VISIT=2: "y" vs "Y"

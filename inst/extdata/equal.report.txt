@@ -1,0 +1,2 @@
+parity: EQUAL (base vs compare)
+rows: 3 vs 3; columns: 3 vs 3

@@ -1,0 +1,57 @@
+{
+  "parity": 1,
+  "equal": false,
+  "base": {
+    "name": "base",
+    "rows": 1,
+    "columns": 2
+  },
+  "compare": {
+    "name": "compare",
+    "rows": 1,
+    "columns": 2
+  },
+  "options": {
+    "keys": [],
+    "tolerance": 1.5e-08,
+    "method": "mixed",
+    "attrs": [
+      "label",
+      "format",
+      "length"
+    ],
+    "max_diffs": 10
+  },
+  "columns": {
+    "only_base": [],
+    "only_compare": [],
+    "type_mismatch": []
+  },
+  "rows": {
+    "n_only_base": 0,
+    "only_base": [],
+    "n_only_compare": 0,
+    "only_compare": []
+  },
+  "attrs": [
+    {
+      "name": "AGE",
+      "attr": "label",
+      "base": "Age",
+      "compare": "Age in years"
+    },
+    {
+      "name": "SEX",
+      "attr": "label",
+      "base": "Sex",
+      "compare": null
+    },
+    {
+      "name": "SEX",
+      "attr": "length",
+      "base": "1",
+      "compare": "2"
+    }
+  ],
+  "values": []
+}

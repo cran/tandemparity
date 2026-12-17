@@ -1,0 +1,54 @@
+{
+  "parity": 1,
+  "equal": false,
+  "base": {
+    "name": "base",
+    "rows": 4,
+    "columns": 1
+  },
+  "compare": {
+    "name": "compare",
+    "rows": 4,
+    "columns": 1
+  },
+  "options": {
+    "keys": [],
+    "tolerance": 0.01,
+    "method": "absolute",
+    "attrs": [],
+    "max_diffs": 10
+  },
+  "columns": {
+    "only_base": [],
+    "only_compare": [],
+    "type_mismatch": []
+  },
+  "rows": {
+    "n_only_base": 0,
+    "only_base": [],
+    "n_only_compare": 0,
+    "only_compare": []
+  },
+  "attrs": [],
+  "values": [
+    {
+      "name": "V",
+      "n_diff": 2,
+      "max_abs_diff": 0.02000000001862645,
+      "diffs": [
+        {
+          "row": 2,
+          "keys": null,
+          "base": 1000000,
+          "compare": 1000000.02
+        },
+        {
+          "row": 4,
+          "keys": null,
+          "base": -5,
+          "compare": -5.011
+        }
+      ]
+    }
+  ]
+}

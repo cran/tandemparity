@@ -1,0 +1,25 @@
+Package: tandemparity
+Title: Compare 'SAS', R and 'Python' Results with One Call
+Version: 0.1.1
+Authors@R: c(
+    person("Mehar Pratap", "Singh", , "meharpratap.singh@procogia.com", role = c("aut", "cre")),
+    person("ProCogia", role = c("cph", "fnd"))
+  )
+Description: Compares two tables, such as a 'SAS' result and its R or 'Python'
+    re-implementation, and reports columns and rows in one table only, type
+    mismatches, attribute differences and values that differ beyond a
+    tolerance. The result has the same JSON layout and text report in R,
+    'Python' and 'SAS', and expect_parity() turns it into a 'testthat' expectation.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: jsonlite, stats, testthat (>= 3.0.0), utils
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
+NeedsCompilation: no
+Packaged: 2026-11-22 21:35:52 UTC; Admin
+Author: Mehar Pratap Singh [aut, cre],
+  ProCogia [cph, fnd]
+Maintainer: Mehar Pratap Singh <meharpratap.singh@procogia.com>
+Repository: CRAN
+Date/Publication: 2026-12-17 13:00:11 UTC
